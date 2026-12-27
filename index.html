@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seu Imóvel Ali — Venda e Locação</title>
+  <meta name="description" content="Casas e apartamentos para comprar ou alugar, escolhidos um a um para você se sentir em casa desde a primeira visita." />
+
+  <!-- Fontes do Google (Playfair Display + Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Ícones Lucide -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER / NAVEGAÇÃO ================= -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo" aria-label="Seu Imóvel Ali - Início">
+        <span class="logo-icon">
+          <i data-lucide="map-pin"></i>
+        </span>
+        <span class="logo-text">Seu Imóvel <em>Ali</em></span>
+      </a>
+
+      <!-- Menu Desktop -->
+      <nav class="nav-menu" id="navMenu" aria-label="Menu principal">
+        <a href="#venda" class="nav-link-pill">Venda</a>
+        <a href="#aluguel" class="nav-link-pill">Aluguel</a>
+        <a href="#contato" class="btn-header-cta">Fale conosco</a>
+      </nav>
+
+      <!-- Botão Menu Mobile -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO (PÁGINA PRINCIPAL) ================= -->
+    <section class="hero" id="inicio">
+      <!-- Fundo em Vídeo Curto (3-5s) / GIF ou Imagem com Zoom de Aproximação -->
+      <div class="hero-media-wrapper">
+        <video class="hero-media ken-burns" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=80">
+          <!-- Quando tiver seu vídeo ou GIF, basta trocar o src abaixo: -->
+          <!-- <source src="assets/video/hero-casa.mp4" type="video/mp4" /> -->
+        </video>
+        <img
+          src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=80"
+          alt="Casa moderna iluminada ao entardecer com piscina"
+          class="hero-fallback ken-burns"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content reveal">
+        <span class="hero-badge">
+          <span class="dot"></span>
+          VENDA E LOCAÇÃO
+        </span>
+
+        <h1 class="hero-title">
+          O lugar certo<br />
+          está <em>logo ali.</em>
+        </h1>
+
+        <p class="hero-subtitle">
+          Casas e apartamentos para comprar ou alugar, escolhidos um a um para você se sentir em casa desde a primeira visita.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#venda" class="btn btn-primary">Quero comprar</a>
+          <a href="#aluguel" class="btn btn-primary">Quero alugar</a>
+        </div>
+      </div>
+
+      <a href="#venda" class="scroll-down" aria-label="Rolar para imóveis à venda">
+        <i data-lucide="arrow-down"></i>
+      </a>
+    </section>
+
+    <!-- ================= SEÇÃO 01: VENDA ================= -->
+    <section class="section section-light" id="venda">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">01 — PARA COMPRAR</span>
+            <h2 class="section-title">Imóveis para <em>venda</em></h2>
+            <p class="section-subtitle">Endereços para morar bem e investir com tranquilidade.</p>
+          </div>
+          <a href="#inicio" class="btn-back" aria-label="Voltar ao início">
+            <i data-lucide="arrow-left"></i> Voltar ao início
+          </a>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Card Venda 1 -->
+          <article class="property-card card-light reveal">
+            <div class="card-media">
+              <span class="card-badge">VENDA</span>
+              <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80" alt="Casa em condomínio fechado" loading="lazy" />
+              <div class="card-location">
+                <i data-lucide="map-pin"></i> Alphaville, Barueri
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Casa em condomínio fechado</h3>
+              <p class="card-price">R$ 2.450.000</p>
+              <ul class="card-features">
+                <li><i data-lucide="bed-double"></i> 4 quartos</li>
+                <li><i data-lucide="bath"></i> 5 banheiros</li>
+                <li><i data-lucide="car"></i> 4 vagas</li>
+                <li><i data-lucide="maximize-2"></i> 380 m²</li>
+              </ul>
+              <a href="https://wa.me/5571981348237?text=Olá!%20Tenho%20interesse%20na%20Casa%20em%20condomínio%20fechado%20(R$%202.450.000)." target="_blank" rel="noopener" class="btn btn-card">
+                Tenho interesse <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card Venda 2 -->
+          <article class="property-card card-light reveal">
+            <div class="card-media">
+              <span class="card-badge">VENDA</span>
+              <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80" alt="Cobertura com vista para a cidade" loading="lazy" />
+              <div class="card-location">
+                <i data-lucide="map-pin"></i> Itaim Bibi, São Paulo
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Cobertura com vista para a cidade</h3>
+              <p class="card-price">R$ 4.900.000</p>
+              <ul class="card-features">
+                <li><i data-lucide="bed-double"></i> 3 quartos</li>
+                <li><i data-lucide="bath"></i> 4 banheiros</li>
+                <li><i data-lucide="car"></i> 3 vagas</li>
+                <li><i data-lucide="maximize-2"></i> 290 m²</li>
+              </ul>
+              <a href="https://wa.me/5571981348237?text=Olá!%20Tenho%20interesse%20na%20Cobertura%20com%20vista%20para%20a%20cidade%20(R$%204.900.000)." target="_blank" rel="noopener" class="btn btn-card">
+                Tenho interesse <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card Venda 3 -->
+          <article class="property-card card-light reveal">
+            <div class="card-media">
+              <span class="card-badge">VENDA</span>
+              <img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=900&q=80" alt="Casa pé na areia" loading="lazy" />
+              <div class="card-location">
+                <i data-lucide="map-pin"></i> Riviera de São Lourenço
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Casa pé na areia</h3>
+              <p class="card-price">R$ 3.750.000</p>
+              <ul class="card-features">
+                <li><i data-lucide="bed-double"></i> 5 quartos</li>
+                <li><i data-lucide="bath"></i> 6 banheiros</li>
+                <li><i data-lucide="car"></i> 4 vagas</li>
+                <li><i data-lucide="maximize-2"></i> 420 m²</li>
+              </ul>
+              <a href="https://wa.me/5571981348237?text=Olá!%20Tenho%20interesse%20na%20Casa%20pé%20na%20areia%20(R$%203.750.000)." target="_blank" rel="noopener" class="btn btn-card">
+                Tenho interesse <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-footer-back reveal">
+          <a href="#inicio" class="btn-back-bottom">
+            <i data-lucide="arrow-up"></i> Voltar ao topo
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO 02: ALUGUEL ================= -->
+    <section class="section section-dark" id="aluguel">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">02 — PARA MORAR JÁ</span>
+            <h2 class="section-title">Imóveis para <em>aluguel</em></h2>
+            <p class="section-subtitle">Prontos para receber você, com contrato simples e sem surpresas.</p>
+          </div>
+          <a href="#inicio" class="btn-back btn-back-dark" aria-label="Voltar ao início">
+            <i data-lucide="arrow-left"></i> Voltar ao início
+          </a>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Card Aluguel 1 -->
+          <article class="property-card card-dark reveal">
+            <div class="card-media">
+              <span class="card-badge">ALUGUEL</span>
+              <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80" alt="Studio iluminado com varanda" loading="lazy" />
+              <div class="card-location">
+                <i data-lucide="map-pin"></i> Pinheiros, São Paulo
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Studio iluminado com varanda</h3>
+              <p class="card-price">R$ 3.200 <span>/mês</span></p>
+              <ul class="card-features">
+                <li><i data-lucide="bed-double"></i> 1 quarto</li>
+                <li><i data-lucide="bath"></i> 1 banheiro</li>
+                <li><i data-lucide="car"></i> 1 vaga</li>
+                <li><i data-lucide="maximize-2"></i> 38 m²</li>
+              </ul>
+              <a href="https://wa.me/5571981348237?text=Olá!%20Tenho%20interesse%20no%20Studio%20iluminado%20com%20varanda%20(R$%203.200/mês)." target="_blank" rel="noopener" class="btn btn-card">
+                Tenho interesse <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card Aluguel 2 -->
+          <article class="property-card card-dark reveal">
+            <div class="card-media">
+              <span class="card-badge">ALUGUEL</span>
+              <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80" alt="Apartamento com varanda gourmet" loading="lazy" />
+              <div class="card-location">
+                <i data-lucide="map-pin"></i> Vila Mariana, São Paulo
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Apartamento com varanda gourmet</h3>
+              <p class="card-price">R$ 5.800 <span>/mês</span></p>
+              <ul class="card-features">
+                <li><i data-lucide="bed-double"></i> 3 quartos</li>
+                <li><i data-lucide="bath"></i> 2 banheiros</li>
+                <li><i data-lucide="car"></i> 2 vagas</li>
+                <li><i data-lucide="maximize-2"></i> 112 m²</li>
+              </ul>
+              <a href="https://wa.me/5571981348237?text=Olá!%20Tenho%20interesse%20no%20Apartamento%20com%20varanda%20gourmet%20(R$%205.800/mês)." target="_blank" rel="noopener" class="btn btn-card">
+                Tenho interesse <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card Aluguel 3 -->
+          <article class="property-card card-dark reveal">
+            <div class="card-media">
+              <span class="card-badge">ALUGUEL</span>
+              <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80" alt="Dois quartos mobiliado" loading="lazy" />
+              <div class="card-location">
+                <i data-lucide="map-pin"></i> Moema, São Paulo
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Dois quartos mobiliado</h3>
+              <p class="card-price">R$ 4.500 <span>/mês</span></p>
+              <ul class="card-features">
+                <li><i data-lucide="bed-double"></i> 2 quartos</li>
+                <li><i data-lucide="bath"></i> 2 banheiros</li>
+                <li><i data-lucide="car"></i> 1 vaga</li>
+                <li><i data-lucide="maximize-2"></i> 74 m²</li>
+              </ul>
+              <a href="https://wa.me/5571981348237?text=Olá!%20Tenho%20interesse%20no%20Apartamento%20Dois%20quartos%20mobiliado%20(R$%204.500/mês)." target="_blank" rel="noopener" class="btn btn-card">
+                Tenho interesse <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-footer-back reveal">
+          <a href="#inicio" class="btn-back-bottom btn-back-dark">
+            <i data-lucide="arrow-up"></i> Voltar ao topo
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO 03: CONTATO / CTA ================= -->
+    <section class="section section-cta" id="contato">
+      <div class="container">
+        <div class="cta-box reveal">
+          <h2 class="cta-title">Vamos encontrar o <em>seu</em><br />imóvel?</h2>
+          <p class="cta-subtitle">Conte o que você procura e receba opções escolhidas para o seu momento.</p>
+
+          <a href="https://wa.me/5571981348237?text=Olá!%20Gostaria%20de%20ajuda%20para%20encontrar%20um%20imóvel." target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <i data-lucide="message-circle"></i> Chamar no WhatsApp
+          </a>
+          <p class="cta-phone">(71) 98134-8237</p>
+
+          <div class="cta-back-wrap">
+            <a href="#inicio" class="btn-back btn-back-dark">
+              <i data-lucide="arrow-left"></i> Voltar ao início
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 <strong>Seu Imóvel Ali</strong>. Todos os direitos reservados.</p>
+      <a href="#inicio" class="footer-top-link">
+        Voltar ao topo <i data-lucide="arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante Voltar ao Topo (mobile e desktop) -->
+  <button class="fab-top" id="fabTop" aria-label="Voltar ao topo">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
